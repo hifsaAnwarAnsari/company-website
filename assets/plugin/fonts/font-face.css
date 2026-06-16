@@ -1,0 +1,160 @@
+/* @font-face {
+    font-family: "Nunito Sans", sans-serif;
+    src: url('../fonts/nunito-sans/NunitoSans-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Nunito Sans", sans-serif;
+    src: url('../fonts/nunito-sans/NunitoSans-LightItalic.woff2') format('woff2');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Nunito Sans", sans-serif;
+    src: url('../fonts/nunito-sans/NunitoSans-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Nunito Sans", sans-serif;
+    src: url('../fonts/nunito-sans/NunitoSans-Italic.woff2') format('woff2');
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Nunito Sans", sans-serif;
+    src: url('../fonts/nunito-sans/NunitoSans-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Nunito Sans", sans-serif;
+    src: url('../fonts/nunito-sans/NunitoSans-SemiBoldItalic.woff2') format('woff2');
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Nunito Sans", sans-serif;
+    src: url('../fonts/nunito-sans/NunitoSans-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Nunito Sans", sans-serif;
+    src: url('../fonts/nunito-sans/NunitoSans-BoldItalic.woff2') format('woff2');
+    font-weight: 700;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Nunito Sans", sans-serif;
+    src: url('../fonts/nunito-sans/NunitoSans-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Nunito Sans", sans-serif;
+    src: url('../fonts/nunito-sans/NunitoSans-ExtraBoldItalic.woff2') format('woff2');
+    font-weight: 800;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Nunito Sans", sans-serif;
+    src: url('../fonts/nunito-sans/NunitoSans-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'NunitoSans';
+    src: url('../fonts/nunito-sans/NunitoSans-BlackItalic.woff2') format('woff2');
+    font-weight: 900;
+    font-style: italic;
+}
+
+
+/*  font-family: "Playfair Display", serif; */
+
+/* @font-face {
+    font-family: 'Playfair Display';
+    src: url('../fonts/playfair-display/PlayfairDisplay-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  @font-face {
+    font-family: 'Playfair Display';
+    src: url('../fonts/playfair-display/PlayfairDisplay-Italic.woff2') format('woff2');
+    font-weight: 400;
+    font-style: italic;
+  }
+  
+  @font-face {
+    font-family: 'Playfair Display';
+    src: url('../fonts/playfair-display/PlayfairDisplay-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+  }
+  
+  @font-face {
+    font-family: 'Playfair Display';
+    src: url('../fonts/playfair-display/PlayfairDisplay-BoldItalic.woff2') format('woff2');
+    font-weight: 700;
+    font-style: italic;
+  }
+  
+  @font-face {
+    font-family: 'Playfair Display';
+    src: url('../fonts/playfair-display/PlayfairDisplay-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+  }
+  
+  @font-face {
+    font-family: 'Playfair Display';
+    src: url('../fonts/playfair-display/PlayfairDisplay-BlackItalic.woff2') format('woff2');
+    font-weight: 900;
+    font-style: italic;
+  }  */
+  
+
+  /*  font-family: 'Georgia '*/
+
+  @font-face {
+       font-family: Georgia, serif;
+    src: url('../fonts/Georgia/georgia.woff') format('woff');
+    font-weight: 400; /* normal */
+    font-style: normal;
+  }
+  
+  @font-face {
+       font-family: Georgia, serif;
+    src: url('../fonts/Georgia/georgiab.woff') format('woff');
+    font-weight: 700; /* bold */
+    font-style: normal;
+  }
+  
+  @font-face {
+       font-family: Georgia, serif;
+    src: url('../fonts/Georgia/georgiai.woff') format('woff');
+    font-weight: 400;
+    font-style: italic;
+  }
+  
+  @font-face {
+       font-family: Georgia, serif;
+    src: url('../fonts/Georgia/georgiaz.woff') format('woff');
+    font-weight: 700;
+    font-style: italic;
+  }
+  

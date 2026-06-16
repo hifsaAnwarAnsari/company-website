@@ -1,0 +1,369 @@
+/************************** hero section **********************/
+
+
+.card-group {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.bg-color-hero {
+    position: relative;
+    background-image: url("../../../images/12.jfif");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    overflow: hidden; 
+}
+
+.bg-color-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgb(0 0 0 / 88%) 0%, rgb(63 55 55 / 70%) 100%);
+    mix-blend-mode: multiply;
+    pointer-events: none; 
+    z-index: 1; 
+}
+.sec-content-wrapper {
+    position: relative;
+    z-index: 2; 
+}
+
+.content-text-line {
+    letter-spacing: normal;
+    font-weight: 400;
+    font-family: "Playfair Display";
+    font-style: normal;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.content-text-line > span {
+    line-height: 1.2em;
+    display: inline-block;
+    font-size: 6rem;
+}
+
+.text-gap {
+    margin: 0 1.3vw;
+}
+
+.content-text-highlight {
+    color: #6a5acd;
+}
+
+.content-text-white {
+    color: #ffffff;
+}
+.content-site{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/************************** intro section **********************/
+.intro-content-site,
+.result-content-site {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 0;
+}
+
+.w-30 {
+    width: 15%;
+}
+
+.logo_content {
+    width: 5rem;
+    height: auto;
+    margin-bottom: 1rem;
+}
+
+.logo_content-into-logo {
+    width: 100%;
+    height: 100%;
+}
+
+.welcome-text {
+    font-size: 0.8rem;
+    color: #555;
+    margin-bottom: 1.5rem;
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.intro-content-headline,
+.result-content-headline {
+    font-size: 2.5rem;
+    font-family: "Playfair Display";
+    margin-bottom: 1rem;
+    color: #000;
+}
+
+.intro-content-subheadline {
+    font-size: 3.5rem;
+    width: 90%;
+    font-family: "Playfair Display";
+    margin-bottom: 2rem;
+    color: #000;
+}
+
+/************************** about section **********************/
+/* === Base Section Styles === */
+.who-we-are,
+.what-we-do {
+    padding: 4rem 2rem;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+}
+
+.who-we-are {
+    background-color: #f4f4f4;
+}
+
+.what-we-do {
+    background-image: url("https://www.cumulit.com/wp-content/uploads/2023/11/What-We-Do.jpg?id=11920");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.spacing-side {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.typo-para,
+.typo-para-2 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 300;
+    font-size: 1.5rem;
+    line-height: 2.25rem;
+    /* margin-top: 1rem; */
+    color: #000;
+}
+
+.heading-type {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-size: 3.25rem;
+    line-height: 3.75rem;
+    margin-bottom: 1rem;
+    color: #000;
+}
+
+.what-we-do .highlight {
+    color: #6a5acd;
+}
+
+/* === Services Section === */
+.services-content-site {
+    width: 85%;
+    margin: 0 auto;
+    min-height: 50vh;
+    padding: 7.5rem 0 3.75rem 0;
+}
+
+.services-content h6 {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: none;
+    font-size: 1.125rem;
+    line-height: 1.875rem;
+    letter-spacing: 0;
+    margin-bottom: 1rem;
+    color: #000;
+}
+
+.services-content ul {
+    margin: 0;
+    list-style: disc;
+    padding-left: 1rem;
+}
+
+.services-content ul li {
+    font-size: 1rem;
+    font-family: "NunitoSans";
+    font-weight: 300;
+    line-height: 1.5rem;
+    letter-spacing: 0;
+    color: #676767;
+    margin-bottom: 0.5rem;
+}
+
+/* ********************* need help section**************************** */
+
+.page-header {
+    background-color: #6a5acd;
+    position: relative;
+    height: 60vh;
+    /* Using viewport height for better scaling */
+    min-height: 300px;
+    /* Minimum height */
+    max-height: 600px;
+    /* Maximum height */
+}
+
+.page-caption {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-section {
+    position: relative;
+    margin-top: -50vh;
+    /* Pull card up into header */
+}
+
+.card-block {
+    padding: 6rem 5rem;
+    /* Using rem units for better scaling */
+    min-height: 70vh;
+    /* Viewport height units */
+    max-height: 600px;
+    /* Maximum height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-sec {
+    background: url("https://www.cumulit.com/wp-content/uploads/2023/11/Need-Help-1.jpg?id=1192n") no-repeat center center;
+    background-size: cover;
+    color: #fff;
+    -webkit-box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+    -moz-box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.image-sec::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.section-title {
+    position: relative;
+}
+
+.section-title h3 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    /* Fluid typography */
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-style: normal;
+    color: #6a5acd;
+    text-transform: none;
+    line-height: 42px;
+    letter-spacing: 0px;
+    margin: 0;
+}
+
+.section-title p {
+    font-size: clamp(1rem, 1.5vw, 1.5rem);
+    /* Fluid typography */
+    font-family: "Nunito Sans";
+    margin-block: 58px !important;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 24px;
+    text-transform: none;
+    line-height: 36px;
+    letter-spacing: 0px;
+}
+
+/* ********************** result ****************************** */
+
+.section-minh-site {
+    min-height: 60vh;
+}
+
+.result-content-subheadline {
+    font-size: 3.5rem;
+    font-family: "Playfair Display";
+    color: #000;
+}
+
+/* ******************** services *********************** */
+
+.feature-section {
+    /* padding: 60px 0; */
+}
+
+.feature-box {
+    height: 100%;
+    padding-inline: 6%;
+    text-align: center;
+    color: white;
+    padding-block: 8%;
+    border-radius: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-box i {
+    font-size: 40px;
+    color: #6a5acd;
+    margin-bottom: 20px;
+}
+
+.feature-box h4 {
+    font-family: "Nunito Sans";
+    font-weight: 600;
+    font-style: normal;
+    text-transform: none;
+    font-size: 24px;
+    line-height: 40px;
+    letter-spacing: 0px;
+    margin-bottom: 35px;
+}
+
+.feature-box p {
+    font-size: 16px;
+    font-family: "Nunito Sans";
+    font-weight: 300;
+    line-height: 24px;
+    letter-spacing: 0px;
+    text-align: center;
+}
+
+.read-more-btn {
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-family: "Nunito Sans" !important;
+    font-weight: 700 !important;
+    font-style: normal;
+    font-size: 10px !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.read-more-btn:hover {
+    background-color: #fff;
+    color: rgb(0, 0, 0);
+}

@@ -1,0 +1,427 @@
+/* :root {
+    --circle-outline: #f3f3f3;
+}
+.bg-dark {
+    background-color: #4a447e !important;
+}
+.loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #151229;
+    height: 100%;
+}
+.block-layer {
+    width: 50%;
+    height: 100%;
+    background-color: #241e45;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.counter {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    color: var(--circle-outline);
+    padding: 2rem 4rem;
+    font-size: 10vw;
+    font-family: "playfair";
+    font-weight: lighter;
+    font-style: italic;
+    z-index: 1000;
+}
+
+
+.circles {
+    position: absolute;
+    left: 5rem;
+    bottom: 5rem;
+    width: 400px;
+    height: 400px;
+    border-radius: 100%;
+}
+
+.circle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: none;
+    border: 1px solid var(--circle-outline);
+    border-radius: 100%;
+}
+
+.circle-inner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    height: 400px;
+}
+
+.circle-inner-rotator {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) scale(0);
+    width: 162.5px;
+    height: 162.5px;
+    background: none;
+    border: 1px solid var(--circle-outline);
+    border-radius: 100%;
+}
+
+.block {
+    position: absolute;
+    top: -100px;
+    left: 200px;
+    width: 0;
+    height: 0px;
+    display: none;
+    background: none;
+    border: 1px solid var(--circle-outline);
+    transform-origin: bottom;
+} */
+.pre-loader {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 0.5em;
+    overflow: hidden;
+    z-index: 2;
+    background: #151229;
+
+}
+
+.pre-loader p {
+    width: max-content;
+    text-transform: uppercase;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 12px;
+    margin: 0;
+    line-height: 60px;
+    color: #fff;
+}
+
+.counter {
+    color: #fff;
+    height: 100px;
+    display: flex;
+    font-family: 'Playfair Display';
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 150px;
+    clip-path: polygon(0 0, 100% 0, 100% 100px, 0 100px);
+}
+
+.num {
+    position: relative;
+    top: -29px;
+}
+
+.offset {
+    position: relative;
+    right: -7.5px;
+}
+
+.progress-bar {
+    position: relative;
+    top: -15px;
+    width: 0;
+    height: 4px;
+    background-color: rgb(255, 255, 255);
+}
+
+
+.content-wrapper {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 100vw;
+    height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    transform: translate(-150%, -50%) scale(0.5);
+    transform-origin: center center;
+    z-index: 10;
+}
+.block-layer {
+    width: 50%;
+    height: 100%;
+    background-color: #241e45;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+.loader-layer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100svh;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.overlap-layer {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.divider-layer {
+    transform: scaleY(0%);
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%) scaleY(0);
+    transform-origin: center top;
+    width: 1px;
+    height: 100%;
+    background-color: #fff;
+    z-index: 3;
+}
+
+.intro-logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 0.25rem;
+}
+
+#word-1 {
+    position: relative;
+    left: -0.5rem;
+    padding-right: 0.25rem;
+    overflow: hidden;
+}
+
+#word-1 h1 {
+    transform: translateY(-120%);
+}
+
+#word-2 {
+    overflow: hidden;
+}
+
+#word-2 h1 {
+    transform: translateY(120%);
+}
+
+.word h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #fff;
+    font-family: "Courier New", Courier, monospace;
+    font-weight: 500;
+    font-style: italic;
+}
+
+
+
+/* Add these media queries to your existing CSS */
+
+/* Ultra-wide screens (2501px-3839px) */
+@media only screen and (min-width: 2501px) and (max-width: 3839px) {
+    .pre-loader p {
+        font-size: 30px;
+        line-height: 80px;
+    }
+    .counter {
+        font-size: 130px;
+        line-height: 180px;
+        height: 180px;
+        clip-path: polygon(0 0, 100% 0, 100% 180px, 0 180px);
+    }
+    .num {
+        top: 13px;
+    }
+}
+
+/* Large desktop screens (2001px-2500px) */
+@media only screen and (min-width: 2001px) and (max-width: 2500px) {
+   .pre-loader p {
+        font-size: 30px;
+        line-height: 80px;
+    }
+    .counter {
+        font-size: 130px;
+        line-height: 180px;
+        height: 180px;
+        clip-path: polygon(0 0, 100% 0, 100% 180px, 0 180px);
+    }
+    .num {
+        top: 13px;
+    }
+}
+
+/* Standard desktop screens (1441px-2000px) */
+@media only screen and (min-width: 1441px) and (max-width: 2000px) {
+    .pre-loader p {
+        font-size: 25px;
+        line-height: 80px;
+    }
+    .counter {
+        font-size: 90px;
+        line-height: 180px;
+        height: 180px;
+        clip-path: polygon(0 0, 100% 0, 100% 180px, 0 180px);
+    }
+    .num {
+        top: 30px;
+    }
+}
+
+/* Laptop screens (1025px-1440px) */
+@media only screen and (min-width: 1025px) and (max-width: 1440px) {
+    .pre-loader p {
+        font-size: 20px;
+        line-height: 50px;
+    }
+    .counter {
+        font-size: 90px;
+        line-height: 120px;
+        height: 120px;
+        clip-path: polygon(0 0, 100% 0, 100% 120px, 0 120px);
+    }
+    .num {
+               top: 2px;
+    }
+}
+
+/* Tablet landscape (769px-1024px) */
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+    .pre-loader p {
+        font-size: 20px;
+        line-height: 45px;
+    }
+    .counter {
+        font-size: 90px;
+        line-height: 100px;
+        height: 100px;
+        clip-path: polygon(0 0, 100% 0, 100% 100px, 0 100px);
+    }
+    .num {
+        top: 0px;
+    }
+}
+
+/* Tablet portrait (601px-768px) */
+@media only screen and (min-width: 601px) and (max-width: 768px) {
+    /* .pre-loader {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1em;
+    } */
+    .pre-loader p {
+        font-size: 20px;
+        line-height: 40px;
+    }
+    .counter {
+        font-size: 70px;
+        line-height: 80px;
+        height: 80px;
+        clip-path: polygon(0 0, 100% 0, 100% 80px, 0 80px);
+    }
+    .num {
+        top: -15px;
+    }
+}
+
+/* Mobile landscape (501px-600px) */
+@media only screen and (min-width: 501px) and (max-width: 600px) {
+    .pre-loader {
+        flex-direction: column;
+        gap: 0.8em;
+    }
+    .pre-loader p {
+        font-size: 20px;
+        line-height: 35px;
+    }
+    .counter {
+        font-size: 68px;
+        line-height: 70px;
+        height: 59px;
+        clip-path: polygon(0 0, 100% 0, 100% 70px, 0 70px);
+    }
+    .num {
+        top: -12px;
+    }
+}
+
+/* Mobile portrait (401px-500px) */
+@media only screen and (min-width: 401px) and (max-width: 500px) {
+    .pre-loader {
+        flex-direction: column;
+        gap: 0.6em;
+    }
+    .pre-loader p {
+        font-size: 20px;
+        line-height: 30px;
+    }
+    .counter {
+           font-size: 55px;
+        line-height: 70px;
+        height: 59px;
+        clip-path: polygon(0 0, 100% 0, 100% 60px, 0 60px);
+    }
+    .num {
+        top: -10px;
+    }
+}
+
+/* Small mobile (320px-400px) */
+@media only screen and (min-width: 320px) and (max-width: 400px) {
+    .pre-loader {
+        flex-direction: column;
+        gap: 0.5em;
+    }
+    .pre-loader p {
+        font-size: 20px;
+        line-height: 25px;
+    }
+    .counter {
+        font-size: 55px;
+        line-height: 70px;
+        height: 59px;
+        clip-path: polygon(0 0, 100% 0, 100% 50px, 0 50px);
+    }
+    .num {
+        top: -8px;
+    }
+}
+
+/* Very small mobile (200px-319px) */
+@media only screen and (min-width: 200px) and (max-width: 319px) {
+    .pre-loader {
+        flex-direction: column;
+        gap: 0.4em;
+    }
+    .pre-loader p {
+        font-size:20px;
+        line-height: 20px;
+    }
+    .counter {
+        font-size: 85px;
+        line-height: 40px;
+        height: 40px;
+        clip-path: polygon(0 0, 100% 0, 100% 40px, 0 40px);
+    }
+    .num {
+        top: -6px;
+    }
+}

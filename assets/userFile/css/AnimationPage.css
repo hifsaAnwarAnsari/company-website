@@ -1,0 +1,106 @@
+.hero-text-reveal{
+  opacity: 0;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+
+.loadPage {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.page-block-layer {
+    width: 50%;
+    height: 100%;
+    background-color: #241e45;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.pageload-layer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100svh;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.page-overlap-layer {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.page-divider-layer {
+    transform: scaleY(0%);
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%) scaleY(0);
+    transform-origin: center top;
+    width: 1px;
+    height: 100%;
+    background-color: #fff;
+    z-index: 3;
+}
+
+
+.reveal__img_inner,
+.reveal__img_b1 {
+    width: 100%;
+    height: 100%;
+}
+
+/* Different clip-path directions for each animation type */
+.reveal__img_item.up-down .reveal__img_inner,
+.reveal__img_item.up-down .reveal__img_b1 {
+    clip-path: polygon(0% 0%, 100% 0%, 100% 0%, 0% 0%);
+}
+
+.reveal__img_item.down-up .reveal__img_inner,
+.reveal__img_item.down-up .reveal__img_b1 {
+    clip-path: polygon(0% 100%, 100% 100%, 100% 100%, 0% 100%);
+}
+
+.reveal__img_item.left-right .reveal__img_inner,
+.reveal__img_item.left-right .reveal__img_b1 {
+    clip-path: polygon(0% 0%, 0% 0%, 0% 100%, 0% 100%);
+}
+
+.reveal__img_item.right-left .reveal__img_inner,
+.reveal__img_item.right-left .reveal__img_b1 {
+    clip-path: polygon(100% 0%, 100% 0%, 100% 100%, 100% 100%);
+}
+
+.reveal__img_inner {
+    background-color: blueviolet;
+}
+
+.reveal__img_b1 {
+    overflow: hidden;
+}
+
+.reveal__img_img {
+    /* display: block; */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    will-change: transform;
+    transform: scale(1.5);
+    opacity: 0;
+}
+

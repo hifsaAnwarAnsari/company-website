@@ -1,0 +1,275 @@
+.bottom-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 90%;
+    margin: -60px auto 40px auto;
+    z-index: 10;
+    position: relative;
+}
+
+.box {
+    flex: 1 1 50%;
+    min-width: 280px;
+    padding: 30px;
+    color: white;
+}
+
+.box-width {
+    width: 100%;
+    max-width: 30rem;
+    margin: 0 auto;
+    padding: 20px 16px;
+}
+
+.yellow-box {
+    background-color: #6a5acd !important;;
+    color: #ffffff;
+}
+
+.dark-box {
+    background-color: #0e121d;
+}
+
+.box h2 {
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    font-size: 30px;
+     color: #ffffff;
+    line-height: 36px;
+    text-transform: none;
+}
+
+.box p {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 24px;
+}
+
+.who-are-text .grve-h3 {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-style: normal;
+    text-transform: none;
+    color: #000;
+    font-size: 36px;
+    line-height: 42px;
+    letter-spacing: 0px;
+}
+
+.who-are-text .grve-para {
+     color: #000;
+    font-family: "Nunito Sans";
+    font-weight: 300;
+    font-style: normal;
+    font-size: 24px;
+    text-transform: none;
+    line-height: 36px;
+    letter-spacing: 0px;
+}
+
+.Mission-text .mission-para {
+    color: #676767;
+    font-size: 16px;
+    font-family: "Nunito Sans";
+    font-weight: 300;
+    line-height: 24px;
+    letter-spacing: 0px;
+    margin-bottom: 15px;
+}
+
+.Mission-text .mission-header {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-style: normal;
+    text-transform: none;
+    font-size: 30px;
+    line-height: 36px;
+    color: #000;
+    letter-spacing: 0px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.Mission-text .mission-grve-para {
+    font-size: 16px;
+    font-family: "Nunito Sans";
+    font-weight: 300;
+    line-height: 24px;
+    color: #676767;
+    letter-spacing: 0px;
+}
+
+.Vision-text .Vision-para {
+    font-size: 16px;
+    font-family: "Nunito Sans";
+    font-weight: 300;
+    line-height: 24px;
+    color: #676767;
+    margin-bottom: 15px;
+    letter-spacing: 0px;
+}
+
+.Vision-text .Vision-header {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-style: normal;
+    color: #000;
+    text-transform: none;
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: 0px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.Vision-text .Vision-grve-para {
+    font-family: "Nunito Sans";
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 24px;
+    color: #676767;
+    letter-spacing: 0px;
+}
+
+.team-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #0f121a;
+}
+
+.team-section h2 {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    font-style: normal;
+    text-transform: none;
+    font-size: 36px;
+    line-height: 42px;
+    letter-spacing: 0px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.team-section p {
+    color: #fff;
+    font-family: "Nunito Sans";
+    font-weight: 300;
+    font-style: normal;
+    font-size: 24px;
+    text-transform: none;
+    line-height: 36px;
+    letter-spacing: 0px;
+    margin-bottom: 40px;
+}
+
+.team-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.team-card {
+    transition: transform 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.team-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.team-image-wrapper img {
+    width: 100%;
+    display: block;
+}
+
+.team-overlay {
+    position: absolute;
+    top: 0px;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    display: flex;
+    transition: 0.3s ease-in;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.team-card:hover .team-overlay {
+    opacity: 1;
+}
+
+.team-social-icons {
+    display: flex;
+    position: absolute;
+    bottom: 35px;
+    width: 20%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.team-social-icons a {
+    color: #fff;
+    margin: 0 3px;
+    vertical-align: middle;
+}
+
+.team-social-icons a:hover {
+    color: #6a5acd;
+    border-radius: 50%;
+    padding: 1px;
+    display: block;
+    width: 2rem;
+
+    text-align: center;
+    height: 2rem;
+    background: #fff;
+}
+
+.team-info {
+    margin-top: 10px;
+}
+
+.team-role {
+    color: #b0b0b0;
+    font-family: "Nunito Sans" !important;
+    font-weight: 700 !important;
+    font-style: normal;
+    font-size: 10px !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: color 0.3s;
+    margin-bottom: 12px;
+}
+
+.team-name {
+    color: #6a5acd;
+    font-family: "Nunito Sans";
+    font-weight: 600;
+    font-style: normal;
+    text-transform: none;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0px;
+}
+
+.contactus-site {
+    background-color: #6a5acd;
+    min-height: 200px;
+}
+
+.contact-us-heading {
+    font-family: "Playfair Display";
+    font-weight: 400;
+    text-transform: none;
+    color: #fff;
+}

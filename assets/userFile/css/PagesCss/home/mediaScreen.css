@@ -1,0 +1,897 @@
+/* Ultra-wide screens */
+@media only screen and (min-width: 2501px) and (max-width: 3839px) {
+    .content-text-line > span {
+        font-size: 6rem !important;
+    }
+
+    .text-gap {
+        margin: 0 1.5vw !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 4rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 5rem !important;
+    }
+
+    .sec-width {
+        width: 50% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1.5rem !important;
+    }
+
+    .welcome-text {
+        font-size: 1.2rem !important;
+    }
+
+    .logo_content {
+        width: 8rem !important;
+    }
+
+    .spacing-side {
+        max-width: 700px !important;
+    }
+
+    .heading-type {
+        font-size: 4.6rem !important;
+        line-height: 4.5rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 2rem !important;
+        line-height: 3.5rem !important;
+    }
+
+    .services-content-site {
+        padding: 10rem 0 5rem 0 !important;
+    }
+
+    .services-content h6 {
+        font-size: 2.5rem !important;
+        line-height: 3.5rem !important;
+        margin-bottom: 2.5rem !important;
+    }
+
+    .services-content ul li {
+        font-size: 2rem !important;
+        line-height: 3rem !important;
+    }
+
+    .feature-box h4 {
+        font-size: 34px !important;
+    }
+
+    .feature-box i {
+        font-size: 53px !important;
+    }
+
+    .feature-box p {
+        font-size: 25px !important;
+        font-family: "Nunito Sans" !important;
+        font-weight: 300 !important;
+        line-height: 36px !important;
+        letter-spacing: 0px !important;
+        text-align: center !important;
+    }
+
+    .read-more-btn {
+        font-size: 16.5px !important;
+    }
+    .card-section {
+        position: relative;
+        margin-top: -38vh;
+    }
+}
+
+@media only screen and (min-width: 2001px) and (max-width: 2500px) {
+    .content-text-line > span {
+        font-size: 6rem !important;
+    }
+
+    .text-gap {
+        margin: 0 1.4vw !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 3.5rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 4.5rem !important;
+    }
+
+    .sec-width {
+        width: 50% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1.5rem !important;
+    }
+
+    .welcome-text {
+        font-size: 1.1rem !important;
+    }
+
+    .logo_content {
+        width: 7rem !important;
+    }
+
+    .spacing-side {
+        max-width: 700px !important;
+    }
+
+    .heading-type {
+        font-size: 4rem !important;
+        line-height: 3.5rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 2rem !important;
+        line-height: 3.1rem !important;
+    }
+
+    .services-content-site {
+        padding: 9rem 0 4.5rem 0 !important;
+    }
+
+    .services-content h6 {
+        font-size: 2rem !important;
+        line-height: 3rem !important;
+        margin-bottom: 2rem !important;
+    }
+
+    .services-content ul li {
+        font-size: 1.5rem !important;
+        line-height: 2.5rem !important;
+    }
+
+    .feature-box h4 {
+        font-size: 34px !important;
+    }
+
+    .feature-box i {
+        font-size: 53px !important;
+    }
+
+    .feature-box p {
+        font-size: 25px !important;
+        font-family: "Nunito Sans" !important;
+        font-weight: 300 !important;
+        line-height: 36px !important;
+        letter-spacing: 0px !important;
+        text-align: center !important;
+    }
+
+    .read-more-btn {
+        font-size: 16.5px !important;
+    }
+}
+
+@media only screen and (min-width: 1921px) and (max-width: 2000px) {
+    .content-text-line > span {
+        font-size: 7rem !important;
+    }
+
+    .text-gap {
+        margin: 0 1.3vw !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 3.2rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 4.2rem !important;
+    }
+
+    .sec-width {
+        width: 50% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1.5rem !important;
+    }
+
+    .spacing-side {
+        max-width: 700px !important;
+    }
+
+    .heading-type {
+        font-size: 4.4rem !important;
+        line-height: 4.5rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 1.75rem !important;
+        line-height: 2.5rem !important;
+    }
+
+    .services-content-site {
+        padding: 8rem 0 4rem 0 !important;
+    }
+
+    .services-content h6 {
+        font-size: 1.85rem !important;
+        line-height: 2.75rem !important;
+        margin-bottom: 1.75rem !important;
+    }
+
+    .services-content ul li {
+        font-size: 1.4rem !important;
+        line-height: 2.25rem !important;
+    }
+
+    .feature-box p {
+        font-size: 22px !important;
+        font-family: "Nunito Sans" !important;
+        font-weight: 300 !important;
+        line-height: 36px !important;
+        letter-spacing: 0px !important;
+        text-align: center !important;
+    }
+
+    .read-more-btn {
+        font-size: 16px !important;
+    }
+}
+
+@media only screen and (min-width: 1881px) and (max-width: 1920px) {
+    .content-text-line > span {
+        font-size: 6.8rem !important;
+    }
+
+    .text-gap {
+        margin: 0 1.2vw !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 3rem !important;
+    }
+
+    .sec-width {
+        width: 50% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1.5rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 4rem !important;
+    }
+
+    .spacing-side {
+        max-width: 700px !important;
+    }
+
+    .heading-type {
+        font-size: 4.3rem !important;
+        line-height: 4.5rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 1.75rem !important;
+        line-height: 2.8rem !important;
+    }
+
+    .services-content-site {
+        padding: 7rem 0 3.5rem 0 !important;
+    }
+
+    .services-content h6 {
+        font-size: 1.75rem !important;
+        line-height: 2.5rem !important;
+        margin-bottom: 1.5rem !important;
+    }
+
+    .services-content ul li {
+        font-size: 1.3rem !important;
+        line-height: 2rem !important;
+    }
+
+    .feature-box p {
+        font-size: 20px !important;
+        font-family: "Nunito Sans" !important;
+        font-weight: 300 !important;
+        line-height: 36px !important;
+        letter-spacing: 0px !important;
+        text-align: center !important;
+    }
+
+    .read-more-btn {
+        font-size: 16px !important;
+    }
+}
+
+@media only screen and (min-width: 1441px) and (max-width: 1880px) {
+    .content-text-line > span {
+        font-size: 6.5rem !important;
+    }
+
+    .text-gap {
+        margin: 0 1.1vw !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 2.8rem !important;
+    }
+
+    .sec-width {
+        width: 50% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1.5rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 3rem !important;
+    }
+
+    .spacing-side {
+        max-width: 600px !important;
+    }
+
+    .heading-type {
+        font-size: 3rem !important;
+        line-height: 3.5rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 1.2rem !important;
+        line-height: 2.5rem !important;
+    }
+
+    .services-content h6 {
+        font-size: 1.2rem !important;
+        line-height: normal !important;
+        margin-bottom: 1.25rem !important;
+    }
+
+    .services-content ul li {
+        font-size: 1.1rem !important;
+        line-height: 1.875rem !important;
+    }
+
+    .feature-box p {
+        font-size: 20px !important;
+        font-family: "Nunito Sans" !important;
+        font-weight: 300 !important;
+        line-height: 36px !important;
+        letter-spacing: 0px !important;
+        text-align: center !important;
+    }
+
+    .read-more-btn {
+        font-size: 16px !important;
+    }
+}
+
+/* Standard desktop sizes */
+@media only screen and (min-width: 1025px) and (max-width: 1440px) {
+    .content-text-line > span {
+        font-size: 6rem !important;
+    }
+
+    .text-gap {
+        margin: 0 1vw !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 2.5rem !important;
+    }
+
+    .sec-width {
+        width: 50% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1.2rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 3.2rem !important;
+    }
+
+    .spacing-side {
+        max-width: 500px !important;
+    }
+
+    .heading-type {
+        font-size: 2.7rem !important;
+        line-height: 4.5rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 1.3rem !important;
+        line-height: 2.2rem !important;
+    }
+}
+
+@media only screen and (min-width: 997px) and (max-width: 1024px) {
+    .content-text-line > span {
+        font-size: 5.5rem !important;
+    }
+
+    .w-30 {
+        width: 25% !important;
+    }
+
+    .text-gap {
+        margin: 0 0.9vw !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 2.3rem !important;
+    }
+
+    .sec-width {
+        width: 75% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1.2rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 3rem !important;
+        width: 95% !important;
+    }
+
+    .spacing-side {
+        max-width: 720px !important;
+    }
+
+    .heading-type {
+        font-size: 2.7rem !important;
+        line-height: 4.5rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 1.1rem !important;
+        line-height: 2.2rem !important;
+    }
+
+    .services-content-site {
+        padding: 5rem 0 2.5rem 0 !important;
+    }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 996px) {
+    .content-text-line > span {
+        font-size: 5rem !important;
+    }
+
+    .text-gap {
+        margin: 0 0.8vw !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 2rem !important;
+    }
+
+    .sec-width {
+        width: 75% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1.1rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 2.7rem !important;
+        width: 100% !important;
+    }
+
+    .w-30 {
+        width: 20% !important;
+    }
+
+    .spacing-side {
+        max-width: 700px !important;
+    }
+
+    .heading-type {
+        font-size: 2.2rem !important;
+        line-height: 3.5rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 1.1rem !important;
+        line-height: 2rem !important;
+    }
+
+    .services-content-site {
+        padding: 5rem 0 2.5rem 0 !important;
+    }
+}
+
+/* Tablet sizes */
+@media only screen and (min-width: 601px) and (max-width: 768px) {
+    .feature-box {
+        padding-inline: 2% !important;
+        text-align: center !important;
+        color: white !important;
+        padding-block: 9% !important;
+        border-radius: 0 !important;
+    }
+
+    .content-text-line > span {
+        font-size: 4rem !important;
+    }
+
+    .text-gap {
+        margin: 0 0.7vw !important;
+    }
+
+    .section-site {
+        padding: 6rem 0 3rem 0 !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 1.8rem !important;
+    }
+
+    .sec-width {
+        width: 75% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 2.4rem !important;
+        width: 100% !important;
+    }
+
+    .w-30 {
+        width: 25% !important;
+    }
+
+    .spacing-side {
+        max-width: 90% !important;
+        padding: 2rem 1rem !important;
+    }
+
+    .who-we-are,
+    .what-we-do {
+        padding: 2rem 1rem !important;
+    }
+
+    .heading-type {
+        font-size: 2.2rem !important;
+        line-height: 3.5rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 1.1rem !important;
+        line-height: 1.5rem !important;
+    }
+
+    .services-content {
+        flex-direction: column !important;
+    }
+
+    .services-content h6,
+    .services-content ul {
+        flex: 1 1 100% !important;
+    }
+}
+
+@media only screen and (min-width: 501px) and (max-width: 600px) {
+    .feature-box {
+        padding-inline: 12% !important;
+        text-align: center !important;
+        color: white !important;
+        padding-block: 9% !important;
+        border-radius: 0 !important;
+    }
+
+    .content-text-line > span {
+        font-size: 3.5rem !important;
+    }
+
+    .text-gap {
+        margin: 0 0.6vw !important;
+    }
+
+    .section-site {
+        padding: 5rem 0 2.5rem 0 !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 1.6rem !important;
+    }
+
+    .sec-width {
+        width: 75% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 2rem !important;
+        width: 100% !important;
+    }
+
+    .welcome-text {
+        font-size: 0.7rem !important;
+    }
+
+    .w-30 {
+        width: 50% !important;
+    }
+
+    .spacing-side {
+        max-width: 100% !important;
+        padding: 2rem 1rem !important;
+    }
+
+    .heading-type {
+        font-size: 2.2rem !important;
+        line-height: 3.5rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 1.1rem !important;
+        line-height: 2rem !important;
+    }
+
+    .services-content-site {
+        padding: 3.5rem 0 1.75rem 0 !important;
+    }
+}
+
+/* Mobile sizes */
+@media only screen and (min-width: 401px) and (max-width: 500px) {
+    .content-text-line > span {
+        font-size: 3rem !important;
+    }
+
+    .text-gap {
+        margin: 0 0.5vw !important;
+    }
+
+    .section-site {
+        padding: 4rem 0 2rem 0 !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 1.4rem !important;
+    }
+
+    .sec-width {
+        width: 75% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 1.8rem !important;
+        width: 100% !important;
+    }
+
+    .welcome-text {
+        font-size: 0.7rem !important;
+    }
+
+    .w-30 {
+        width: 50% !important;
+    }
+
+    .logo_content {
+        width: 4rem !important;
+    }
+
+    .heading-type {
+        font-size: 2.2rem !important;
+        line-height: 3.5rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 1.1rem !important;
+        line-height: 2rem !important;
+    }
+
+    .services-content-site {
+        padding: 3rem 0 1.5rem 0 !important;
+    }
+
+    .services-content .col-12 {
+        margin-bottom: 1.5rem !important;
+    }
+
+    .feature-box {
+        padding-inline: 12% !important;
+        text-align: center !important;
+        color: white !important;
+        padding-block: 9% !important;
+        border-radius: 0 !important;
+    }
+}
+
+@media only screen and (min-width: 301px) and (max-width: 400px) {
+    .card-block {
+        padding: 6rem 2rem !important;
+    }
+
+    .content-text-line {
+        /* flex-direction: column; */
+        align-items: center !important;
+    }
+
+    .content-text-line > span {
+        font-size: 2.8rem !important;
+        margin: 0.3rem 0 !important;
+    }
+
+    .text-gap {
+        margin: 0 !important;
+    }
+
+    .section-site {
+        padding: 3.5rem 0 1.75rem 0 !important;
+    }
+
+    .sec-width {
+        width: 75% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1rem !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 1.2rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 1.5rem !important;
+        width: 100% !important;
+    }
+
+    .welcome-text {
+        font-size: 0.6rem !important;
+    }
+
+    .w-30 {
+        width: 50% !important;
+    }
+
+    .logo_content {
+        width: 3.5rem !important;
+    }
+
+    .heading-type {
+        font-size: 1.75rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 1.1rem !important;
+    }
+
+    .services-content-site {
+        padding: 2.5rem 0 1.25rem 0 !important;
+    }
+
+    .feature-box {
+        padding-inline: 12% !important;
+        text-align: center !important;
+        color: white !important;
+        padding-block: 9% !important;
+        border-radius: 0 !important;
+    }
+}
+
+@media only screen and (min-width: 200px) and (max-width: 300px) {
+    .card-block {
+        padding: 6rem 2rem !important;
+    }
+
+    .content-text-line {
+        /* flex-direction: column!important; */
+        align-items: center !important;
+    }
+
+    .content-text-line > span {
+        font-size: 2.2rem !important;
+        margin: 0.2rem 0 !important;
+    }
+
+    .text-gap {
+        margin: 0 !important;
+    }
+
+    .section-site {
+        padding: 3rem 0 1.5rem 0 !important;
+    }
+
+    .sec-width {
+        width: 75% !important;
+    }
+
+    .result-content-subheadline {
+        font-size: 1rem !important;
+    }
+
+    .intro-content-headline,
+    .result-content-headline {
+        font-size: 1rem !important;
+    }
+
+    .intro-content-subheadline {
+        font-size: 1.2rem !important;
+        width: 100% !important;
+    }
+
+    .welcome-text {
+        font-size: 0.5rem !important;
+    }
+
+    .w-30 {
+        width: 60% !important;
+    }
+
+    .logo_content {
+        width: 3rem !important;
+    }
+
+    .heading-type {
+        font-size: 1.5rem !important;
+    }
+
+    .services-content-site {
+        padding: 2rem 0 1rem 0 !important;
+    }
+
+    .services-content ul li {
+        font-size: 0.75rem !important;
+        line-height: 1.25rem !important;
+    }
+
+    .typo-para,
+    .typo-para-2 {
+        font-size: 1rem !important;
+    }
+
+    .feature-box {
+        padding-inline: 12% !important;
+        text-align: center !important;
+        color: white !important;
+        padding-block: 9% !important;
+        border-radius: 0 !important;
+    }
+}

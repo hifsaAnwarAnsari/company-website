@@ -1,0 +1,108 @@
+/* 1. Use a more intuitive box-sizing model */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Reset default spacing */
+* {
+    margin: 0;
+    padding: 0;
+}
+/* Enable scrolling after animations */
+body.allow-scroll,
+html.allow-scroll {
+    overflow-y: auto;
+    overflow-x: hidden;
+    height: auto;
+}
+
+/* 5. Base body styles */
+html,
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+}
+/* Smooth scrolling for the whole page */
+html {
+    scroll-behavior: smooth;
+}
+/* 6. HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
+}
+
+/* 7. List and link normalization */
+ol,
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* 8. Table reset */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* 9. Media elements defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 10. Inherit fonts in form controls */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 11. Text element enhancements */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-wrap: balance;
+}
